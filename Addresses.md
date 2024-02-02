@@ -9,3 +9,7 @@ subnet masks: 255.255.255.0 -All the 255s make up the network ID and the 0 place
 routers and hosts are on the network layer
 
 Port: What software the the data is sent to.
+
+Ipv4: Time to live
+Ipv6: Time to hop
+Alters the starting address.
