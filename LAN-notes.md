@@ -1,4 +1,4 @@
-LAN: A group a system the can communicate with each other without going through a router. Systems connect to a switch which is then connected to a router.
+LAN: A group a system the can communicate with each other without going through a router. Systems connect to a switch which is then connected to a router. They should all share a common default gateway.
 
 PAN: Network centered around a person
 
