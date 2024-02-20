@@ -1,1 +1,1 @@
-I got rid of all the modules in the switch so I only had the three specified in the instructions but that didn't allow a successful connection to the router so I am adding a fourth PT-SWITCH-NM-1CFE. I am also adding one to the router so it can connect as the two fast ethernet slots were used by the PCs.
+Everything has an IP address and default gateway but things cant talk. 
