@@ -1,4 +1,4 @@
-###Summary:
+### Summary:
 This lab was created to expose us to linking multiple networks together using subnetting.
 
 ### Tips:
