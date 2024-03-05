@@ -1,3 +1,6 @@
+### Notes
+When doing static routing, use the network address, not a host address.
+
 ### Problems
 Cisco is saying that my manufacturing and engineering networks are overlapping.
 
