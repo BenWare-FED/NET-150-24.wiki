@@ -21,3 +21,5 @@
 [Lab 9.1 Tech Journal](https://github.com/BenWare-FED/NET-150-24/wiki/Lab-9.1-Tech-Journal)
 
 [Lab 9.2 Tech Journal](https://github.com/BenWare-FED/NET-150-24/wiki/Lab-9.2-Tech-Journal)
+
+[Lab 10.1 Tech Journal](https://github.com/BenWare-FED/NET-150-24/wiki/Lab-10.1-Tech-Journal)
