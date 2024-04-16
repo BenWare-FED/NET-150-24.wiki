@@ -14,5 +14,3 @@ Configure wireless routers from the GUI
 When setting up the wireless router, it giving me an error saying "IP address and gateway are not on the same subnet!". -I had a 9 where I needed an 8.
 
 My laptops cant connect to the web server. -I had the cables in the wrong ports in the wired router.
-
-sadfdsfsdaf
